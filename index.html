@@ -13,13 +13,6 @@ header{text-align:center;margin-bottom:24px;padding:22px 16px;background:rgba(14
 header h1{font-size:clamp(1.6rem,4vw,2.4rem);letter-spacing:.04em;text-transform:uppercase}
 header h1 span{color:var(--accent)}
 header p{color:var(--muted);margin-top:8px}
-.benefit{max-width:720px;margin:20px auto 4px;padding:22px 18px;border-radius:18px;background:linear-gradient(135deg,rgba(239,68,68,.20),rgba(14,165,233,.16));border:1px solid rgba(239,68,68,.5);box-shadow:0 10px 30px rgba(239,68,68,.14)}
-.benefit-badge{display:inline-block;background:#ef4444;color:#fff;font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:12px}
-.benefit-title{font-size:clamp(1.35rem,4.6vw,2rem);font-weight:800;line-height:1.2;color:#fff;margin-bottom:12px}
-.benefit-text{font-size:clamp(1rem,2.9vw,1.15rem);line-height:1.65;color:#e2e8f0;margin-top:0}
-.benefit-text strong{color:#fff}
-.benefit-thanks{margin-top:14px;font-weight:700;font-size:clamp(1rem,2.9vw,1.1rem);color:#fca5a5}
-.header-sub{margin-top:18px}
 .section-card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:18px;margin-bottom:22px}
 .section-title{font-size:1.15rem;margin-bottom:14px;font-weight:700}
 .prizes-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
@@ -51,19 +44,27 @@ header p{color:var(--muted);margin-top:8px}
 #toast{position:fixed;left:50%;bottom:150px;transform:translateX(-50%);background:#ef4444;color:#fff;padding:12px 16px;border-radius:12px;font-weight:700;font-size:.9rem;z-index:200;max-width:90vw;text-align:center;display:none;box-shadow:0 8px 24px rgba(0,0,0,.4)}
 #toast.ok{background:#22c55e;color:#052e16}
 .btn-secondary{background:#1e293b;color:var(--text);border:1px solid var(--border);border-radius:10px;padding:9px 14px;font-weight:600;cursor:pointer}
+.charity{margin:18px auto 4px;max-width:760px;padding:22px 20px;border-radius:18px;background:linear-gradient(135deg,rgba(14,165,233,.16),rgba(34,197,94,.12));border:1px solid rgba(14,165,233,.45);box-shadow:0 10px 30px rgba(14,165,233,.12)}
+.charity-badge{display:inline-block;background:var(--accent-2);color:#052e16;font-weight:800;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:12px}
+.charity h2{font-size:clamp(1.35rem,4.2vw,2rem);line-height:1.2;margin-bottom:12px}
+.charity h2 span{color:var(--accent-2)}
+.charity p.charity-text{color:var(--text);font-size:clamp(1rem,2.6vw,1.12rem);line-height:1.6;margin-top:0}
+.charity p.charity-text strong{color:#fff}
+.charity p.charity-thanks{margin-top:14px;font-weight:700;color:var(--accent-2);font-size:1.05rem}
 </style>
 </head>
 <body>
 <div class="container">
 <header>
 <h1>Premiação do <span>Vinicius</span></h1>
-<div class="benefit">
-<span class="benefit-badge">❤️ Rifa beneficente</span>
-<div class="benefit-title">Sofri um acidente de moto e preciso da sua ajuda</div>
-<p class="benefit-text">Estou passando por um momento muito difícil. Depois do acidente, minha vida mudou e hoje conto com a solidariedade de amigos, familiares e pessoas de bom coração. Esta rifa foi criada para me apoiar nessa fase de recuperação. <strong>Cada número adquirido é um gesto de carinho que faz toda a diferença</strong> e, além de ajudar, você ainda concorre a 4 prêmios incríveis.</p>
-<p class="benefit-thanks">Muito obrigado de coração por fazer parte dessa corrente do bem! 🙏</p>
+<div class="charity">
+<span class="charity-badge">❤️ Rifa Beneficente</span>
+<h2>Sua ajuda pode <span>mudar o meu recomeço</span></h2>
+<p class="charity-text">Sofri um <strong>acidente de moto</strong> que transformou a minha rotina de um dia para o outro. Hoje enfrento uma fase difícil de <strong>recuperação</strong>, e esta rifa nasceu da necessidade de contar com a solidariedade de quem tem um coração generoso.</p>
+<p class="charity-text" style="margin-top:10px">Cada número adquirido, por menor que pareça, é um <strong>gesto de apoio</strong> que faz toda a diferença e ainda dá a você a chance de concorrer a prêmios incríveis.</p>
+<p class="charity-thanks">🙏 Participe, compartilhe e ajude a espalhar essa corrente do bem. Muito obrigado de coração!</p>
 </div>
-<p class="header-sub">Escolha seu número (001 a 350) e concorra a 4 prêmios incríveis! Valor da cota: R$ <span id="unitPriceLabel">10,00</span></p>
+<p>Escolha seu número (001 a 350) e concorra a 4 prêmios incríveis! Valor da cota: R$ <span id="unitPriceLabel">10,00</span></p>
 </header>
 
 <section class="section-card">
